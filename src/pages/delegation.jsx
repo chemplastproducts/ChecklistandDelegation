@@ -17,10 +17,10 @@ import AdminLayout from "../components/layout/AdminLayout";
 const CONFIG = {
   // Google Apps Script URL
   APPS_SCRIPT_URL:
-    "https://script.google.com/macros/s/AKfycbyPJT9aAXFq9A3Z0S3PCZTd8OhT5jdDXYjhkftgLVlWKadfH5ACcWx8AODGesaA4yeuLQ/exec",
+    "https://script.google.com/macros/s/AKfycbwcmMvtW0SIzCnaVf_b5Z2-RXc6Ujo9i0uJAfwLilw7s3I9CIgBpE8RENgy8abKV08G/exec",
 
   // Google Drive folder ID for file uploads
-  DRIVE_FOLDER_ID: "1fXEND0ZE-DFTSadzFWgD6hw-KMemdlWv",
+  DRIVE_FOLDER_ID: "1kLgPsVFihX4BF0-p-UhcixaT810yvARc",
 
   // Sheet names
   SOURCE_SHEET_NAME: "DELEGATION",
